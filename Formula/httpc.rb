@@ -1,8 +1,8 @@
 class Httpc < Formula
   desc "Run .http files from the terminal, in CI and from a coding agent"
   homepage "https://dan323.github.io/http-client/"
-  url "https://github.com/dan323/http-client/releases/download/v1.0.0/httpc-1.0.0.tar"
-  sha256 "3bc335f49e210a3e154e1315fc78bc0e9b413b3a083e8b2abc556df7454d63ef"
+  url "https://github.com/dan323/http-client/releases/download/v1.1.1/httpc-1.1.1.tar"
+  sha256 "363539ca0ede60e4d2557c6b07001f8e034822259a86cf95a0393d5445142d30"
   license "MIT"
 
   depends_on "openjdk@21"
