@@ -1,8 +1,8 @@
 class HttpcMcp < Formula
   desc "MCP server for running the requests of .http files from a coding agent"
   homepage "https://dan323.github.io/http-client/agents/"
-  url "https://github.com/dan323/http-client/releases/download/v1.1.1/httpc-mcp-1.1.1.tar"
-  sha256 "48a736fe58ed840b05de0f99cd55b74fa9a4a61710ce3d764c30283cb84300d5"
+  url "https://github.com/dan323/http-client/releases/download/v1.2.0/httpc-mcp-1.2.0.tar"
+  sha256 "10ca61c4afa9dd1e29e98605fe0fe726953cda4b8952f3a36176c880a5c80509"
   license "MIT"
 
   depends_on "openjdk@21"
